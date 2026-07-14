@@ -8,7 +8,7 @@ Welcome to the **Weather Dashboard** project! This repository houses a highly re
 
 Here is a glance at the real-time data display and UI design:
 
-![Weather Dashboard UI](./screenshots/dashboard_preview.jpg)
+![Weather Dashboard UI](./screenshots/dashboard_preview.png)
 
 ---
 
