@@ -34,4 +34,4 @@ Here is a glance at the real-time data display and UI design:
 To run the telemetry dashboard locally on your system, clone this repository and execute the main layout file:
 
 ```bash
-git clone [https://github.com/narayan-shaw/weather-dashboard.git](https://github.com/narayan-shaw/weather-dashboard.git)
+git clone [https://github.com/Ayan933710/weather-dashboard.git](https://github.com/Ayan933710/weather-dashboard.git)
